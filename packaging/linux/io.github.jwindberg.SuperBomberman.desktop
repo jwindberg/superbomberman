@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Super Bomberman
+Comment=Super Bomberman (1993 Hudson Soft SNES) recreated in Rust
+Exec=superbomberman
+Icon=superbomberman
+Categories=Game;ArcadeGame;
+Terminal=false
