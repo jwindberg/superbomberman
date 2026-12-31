@@ -1,0 +1,13 @@
+[package]
+name = "superbomberman"
+version = "0.1.0"
+edition = "2024"
+description = "Super Bomberman (1993 Hudson Soft SNES) faithful native cross-platform Rust recreation"
+
+[dependencies]
+winit = "0.30"
+softbuffer = "0.4"
+cpal = "0.15"
+
+[profile.release]
+strip = "symbols"
